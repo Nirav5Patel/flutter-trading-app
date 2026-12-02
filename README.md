@@ -155,3 +155,7 @@ GitHub: [Nirav5Patel](https://github.com/Nirav5Patel)
 ## Repository
 
 [Flutter Trading App – GitHub](https://github.com/Nirav5Patel/flutter-trading-app)
+
+## Video Link
+
+https://drive.google.com/file/d/1z07NRpqlcSBC9P6sqPFRhUpuVr4gMVyl/view?usp=sharing
